@@ -1,0 +1,100 @@
+Object-Oriented Programming (OOP) is a programming style that organizes programs using objects and classes. OOP helps programmers create programs that are easier to understand, manage, and reuse. In C++, OOP is widely used to build real-world applications such as games, banking systems, school systems, and mobile applications.
+
+A class is a blueprint or template used to create objects. A class contains variables and functions that describe the properties and behaviors of an object. Variables inside a class are called attributes, while functions inside a class define what the object can do.
+
+Example of a class in C++:
+
+```cpp
+class Car
+{
+public:
+    string brand;
+    int speed;
+};
+```
+
+In this example, Car is the class. The attributes are brand and speed.
+
+Objects are real instances created from a class. When we create an object, it gets its own data and can use the functions inside the class.
+
+Example:
+
+```cpp
+Car car1;
+car1.brand = "Toyota";
+car1.speed = 120;
+```
+
+Here, car1 is an object of the Car class.
+
+Attributes are variables that store information about an object. For example, a student object may have attributes such as name, age, and course.
+
+Functions are actions that an object can perform. They are sometimes called methods in OOP.
+
+Example:
+
+```cpp
+class Car
+{
+public:
+    void drive()
+    {
+        cout << "The car is moving." << endl;
+    }
+};
+```
+
+The function drive() tells the object what action to perform.
+
+Encapsulation is the process of hiding data and protecting it from direct access. This is done using private variables and public functions. Encapsulation improves security and control in a program.
+
+Example:
+
+```cpp
+class BankAccount
+{
+private:
+    double balance;
+
+public:
+    void setBalance(double b)
+    {
+        balance = b;
+    }
+
+    double getBalance()
+    {
+        return balance;
+    }
+};
+```
+
+In this example, balance is private and cannot be accessed directly outside the class.
+
+Function overriding happens when a child class provides its own version of a function that already exists in the parent class. This is part of inheritance and polymorphism in OOP.
+
+Example:
+
+```cpp
+class Animal
+{
+public:
+    void sound()
+    {
+        cout << "Animal makes a sound" << endl;
+    }
+};
+
+class Dog : public Animal
+{
+public:
+    void sound()
+    {
+        cout << "Dog barks" << endl;
+    }
+};
+```
+
+In this example, the Dog class overrides the sound() function from the Animal class.
+
+In conclusion, OOP in C++ helps programmers organize code into classes and objects. It improves code reuse, security, and maintenance. Important concepts such as classes, objects, attributes, functions, encapsulation, and function overriding make programming easier and more efficient.
